@@ -2,10 +2,12 @@
 
 <html>
     <head>
-        <link rel="stylesheet" href="static/css/styles.css">
+        <title>Verdant</title> 
+
+        <link rel="stylesheet" 
+        href="{{ url_for('static', filename='css/styles.css') }}"> <!--This is Jinja, this syntax says "generate the URL for the styles.css"-->
     </head>
     <body>
-        <title>Verdant</title>
         <h1>Verdant</h1>
         <h2>A place where ideas grow</h2>
         <button>Enter garden</button>
